@@ -1,4 +1,4 @@
-#Resources  
+# Resources  
 
 **Resources** is an *extension* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
@@ -8,7 +8,7 @@
 
 [Visit the page dedicated to **Usage and Tips**.](https://github.com/adaptlearning/adapt-contrib-resources/wiki/Usage-and-Tips)  
 
-##Installation
+## Installation
 
 As one of Adapt's *[core components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components),* **Resources** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
 
@@ -20,7 +20,7 @@ With the [Adapt CLI](https://github.com/adaptlearning/adapt-cli) installed, run 
 <div float align=right><a href="#top">Back to Top</a></div>
 
 
-##Settings  
+## Settings  
 
 The attributes listed below are used in *course.json* to configure **Resources**, and are properly formatted as JSON in [*example.json*](https://github.com/adaptlearning/adapt-contrib-resources/blob/master/example.json). Visit the [**Resources** wiki](resources/wiki) for more information about how they appear in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki). 
 
@@ -64,6 +64,6 @@ The relationship between **Resources**'s properties and the way they are present
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-##Limitations
+## Limitations
  
 No known limitations.  
